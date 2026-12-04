@@ -398,6 +398,7 @@ function Footer({navigate}) {
     {src:"/brand-credor.png",name:"Credor"},
     {src:"/brand-titoni.png",name:"Titoni",scale:1.4},
     {src:"/brand-chopard.png",name:"Chopard",scale:1.1},
+    {src:"/brand-audemars-piguet.png",name:"Audemars Piguet",scale:1.1},
   ];
   const links=[["Shop","shop"],["About","about"],["Journal","journal"],["Events","events"],["Servicing","servicing"],["Contact","contact"]];
   return (
